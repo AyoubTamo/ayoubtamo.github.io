@@ -186,7 +186,7 @@
             position: relative;
             z-index: 2;
             font-size: clamp(1.1rem, 2.2vw, 1.8rem);
-            max-width: 50ch;
+            max-width: 30ch;
             margin-top: 2vh;
             opacity: 0;
             animation: fade 1s .9s forwards
@@ -821,19 +821,20 @@
                     fetchpriority="high"></div>
             <div>
                 <h1 id="name"><span><i>Ayoub</i></span><span><i>Tamo Ahmed</i></span></h1>
-                <p class="role" id="role">A dedicated and creative prof. educational coordination, school administration, and English language teaching, with additional artistic skills in wall painting, creative design</p>
+                <p class="role" id="role" style="max-width: 50ch;">
+                    A dedicated and creative prof. educational coordination, school administration, and English language
+                    teaching, with additional artistic skills in wall painting, creative design
+                </p>
             </div>
         </div>
     </header>
 
     <section class="profile">
-         <div style="max-width:60ch;margin-top:10vh" data-fx="up">
-            Based in Zakho, Kurdistan Region of Iraq. An English Language graduate with years in the classroom, from
-            kindergarten to Grade Two, now the official Educational Coordinator at Sunshine Private School. He plans the
-            timetables, supports the teachers, supervises school events and paints the murals.
-        </div>
         <div class="row">
-            <p data-fx="left">Recognized and awarded by Sunshine English School in appreciation of my dedication, hard work, and valuable contributions to education and school development.</p>
+            <p data-fx="left">
+                Recognized and awarded by Sunshine English School in appreciation of my dedication, hard work, and
+                valuable contributions.
+            </p>
             <button type="button" class="ph-btn" data-fx="right" data-lb="7.jpg"
                 data-cap="Award of Appreciation — Sunshine English School">
                 <div class="ph"><img src="7.jpg"
@@ -841,12 +842,22 @@
                         decoding="async"></div>
             </button>
         </div>
-       
     </section>
+
+
+    <section class="win" style="background: #135363;">
+        <p data-fx="up" style="max-width: 100%;font-size: 1.3rem; color: white;">Based in Zakho, Kurdistan Region of
+            Iraq. An English
+            Language graduate with years in the
+            classroom, from kindergarten to Schools, now the official Educational Coordinator at Sunshine Private
+            School. He plans the timetables, supports the teachers, supervises school events and paints the murals.
+        </p>
+    </section>
+
+
 
     <section class="win">
         <div class="two">
-            <div class="big" data-fx="zoom">1st</div>
             <div class="big" data-fx="zoom">1st</div>
         </div>
         <p data-fx="up">First place in the school's coordinator evaluation, two years in a row.</p>
@@ -1121,7 +1132,7 @@
         <div class="cols">
             <div data-fx="left">
                 <h3>University of Zakho</h3>
-                <p>Degree in English Language, Faculty of Humanities. Graduated 2021.</p>
+                <p>Degree in English Language, Faculty of Humanities. Graduated 2020 - 2021.</p>
                 <button type="button" class="ph-btn" data-lb="4.jpg"
                     data-cap="Academic &amp; official education events">
                     <div class="ph dark"><img src="4.jpg" alt="Ayoub in a suit at an academic ceremony" loading="lazy"
